@@ -4,7 +4,7 @@
 
 A lightweight launcher for the apps you use and the music you leave on.
 
-[![Download Standard APK](docs/preview/download-standard.svg)](https://github.com/Itachi0099/VOID/releases/download/v1.0.0/VOID-1.0.0-Standard.apk) &nbsp; [![Download Music APK](docs/preview/download-music.svg)](https://github.com/Itachi0099/VOID/releases/download/v1.0.0/VOID-1.0.0-Music.apk)
+[![Download Standard APK](docs/preview/download-standard.svg)](https://github.com/Zagotmefreakin/VOID/releases/download/v1.0.0/VOID-1.0.0-Standard.apk) &nbsp; [![Download Music APK](docs/preview/download-music.svg)](https://github.com/Zagotmefreakin/VOID/releases/download/v1.0.0/VOID-1.0.0-Music.apk)
 
 ![Now Playing with synthetic album art and a matching gradient](docs/preview/playing.png)
 
@@ -60,7 +60,7 @@ VOID runs as a standalone app. Android and the system Home button stay in place.
 
 **Requirements** · Android TV 8.0 or newer (API 26+). Tested on a TCL 43S5K running Android TV 14.
 
-1. Open [GitHub Releases](https://github.com/Itachi0099/VOID/releases) and choose **one** v1.0.0 APK. Start with Standard unless you want Spotify or the optional Red shortcut in other apps.
+1. Open [GitHub Releases](https://github.com/Zagotmefreakin/VOID/releases) and choose **one** v1.0.0 APK. Start with Standard unless you want Spotify or the optional Red shortcut in other apps.
 2. Download `SHA256SUMS.txt` from the same release. Compare the matching entry with the SHA-256 of your file. For example, on macOS run `shasum -a 256 VOID-1.0.0-Standard.apk`. On Linux use `sha256sum`. Stop if the values differ.
 3. Transfer the APK to the TV and open it in a file manager. If prompted, allow that app to install unknown apps for this installation, then turn the setting off again.
 
@@ -105,7 +105,7 @@ On a TCL 43S5K running Android TV 14 with 932 MiB of kernel-visible RAM, Music a
 
 D-pad navigation missed the 3% jank target during Spotify playback. With the Red service off, 0.32% of frames were janky while paused and 5.9–17.0% during playback. See [measurements and test conditions](docs/PERFORMANCE.md).
 
-Across the two editions, v1.0.0 passed 321 unit tests and 150 emulator tests. Lint passed for both.
+Across the two editions, v1.0.0 passed 321 unit tests (160 Standard, 161 Music) and 150 emulator tests. Lint passed for both. To rerun the unit tests and lint, use the first command under [Development](#development). Emulator tests need a connected emulator or device.
 
 ## Architecture
 
@@ -137,6 +137,10 @@ Unsigned APKs land in `launcher/app/build/outputs/apk/<edition>/release/`. For b
 ## Contributing
 
 For bug reports, include the edition, Android version, remote steps and expected behaviour. Use synthetic tracks for screenshots. Leave device identifiers, personal media and raw logs out of issues and pull requests.
+
+## How VOID was built
+
+VOID was developed with AI assistance. Most commits carry a `Co-Authored-By: Claude` trailer, and [CLAUDE.md](CLAUDE.md) holds the instructions the agent works from. Test conditions for each measurement are recorded in [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
 
 ## Roadmap
 
